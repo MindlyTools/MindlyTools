@@ -1,5 +1,8 @@
 # MindlyTools
 
+Deployment link:
+https://mindlytools-1.onrender.com/
+
 > [!IMPORTANT]
 > This project is still in development!
 
